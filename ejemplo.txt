@@ -1,5 +1,5 @@
 Este es un archivo de ejemplo.
 
-Estas tres primeras lineas estaban escritas inicialmente.
- 
-Esta es la unión del repositorio local y de GitHub
+Estas tres primeras líneas estaban escritas inicialmente. 
+
+Esta es la copia unión del repositorio local y de GitHub
