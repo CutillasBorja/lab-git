@@ -1,3 +1,4 @@
-* Provocar y resolver un conflicto 
+Provocando y creando conflictos
 
-Esto esta escrito inicialmente
+Estas lineas estan escritas inicialmente 
+Esta es la modificación desde local
